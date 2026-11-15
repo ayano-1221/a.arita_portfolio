@@ -444,9 +444,9 @@ html {
 /* graphic */
 .graphic_list {
   display: flex;
-  gap: 2rem;
+  gap: 1.5rem;
   justify-content: space-between;
-  height: 20rem;
+  height: 30rem;
 }
 
 .graphic_design a {
