@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <line x1="100.42" y1="167.68" x2="100.72" y2="301.08" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+  <path d="M181.09,91.77l-113.15,106.48c-21.89,20.6-21.81,55.4.17,75.9l112.69,105.09" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+  <line x1="397.54" y1="167.03" x2="397.57" y2="301.08" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+  <path d="M317.56,91.77l113.15,106.48c21.89,20.6,21.81,55.4-.17,75.9l-112.69,105.09" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+  <line x1="328.44" y1="64.19" x2="167.88" y2="406.58" fill="none" stroke="#ed6c37" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+</svg>

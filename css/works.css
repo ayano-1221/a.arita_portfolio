@@ -16,6 +16,10 @@ body {
   font-size: 1.5rem;
 }
 
+html {
+  scroll-padding-top: 7rem;
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -55,6 +59,10 @@ h3::before {
   background-color: var(--accent);
 }
 
+main {
+  padding-top: 4rem;
+}
+
 @media screen and (max-width: 768px) {
   body {
     font-size: 1rem;
@@ -64,7 +72,7 @@ h3::before {
     display: flex;
     align-items: center;
     gap: 1rem;
-    margin: 6rem 0 3rem 0;
+    margin: 3rem 0 3rem 0;
   }
 
   body {
@@ -78,6 +86,26 @@ h3::before {
 
 header {
   background-color: #393939;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  transition: background-color 0.3s;
+}
+
+header.scrolled {
+  background-color: rgba(57, 57, 57, 0.75);
+}
+
+header.scrolled::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(57, 57, 57, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: -1;
 }
 
 header .container {
@@ -87,7 +115,7 @@ header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 7rem;
+  height: 6rem;
 }
 
 header h1 {
@@ -99,8 +127,14 @@ header ul {
   gap: 2rem;
 }
 
+header h1 img {
+  width: 4rem;
+  height: auto;
+  display: block;
+}
+
 nav {
-  font-size: 2rem;
+  font-size: 1.7rem;
 }
 
 nav a {
@@ -119,6 +153,75 @@ nav a::after {
 }
 nav a:hover::after {
   width: 100%;
+}
+
+/* ハンバーガー */
+.hamburger {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  header .container {
+    height: 4rem;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+    position: relative;
+  }
+  .nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+  }
+  .hamburger span {
+    width: 2rem;
+    height: 2px;
+    background: var(--text);
+  }
+
+  .nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: auto;
+    background-color: rgba(57, 57, 57, 0.85);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 1000;
+    padding: 5rem 2rem 2rem;
+    transition: 0.5s;
+  }
+
+  .nav.active {
+    right: 0;
+
+    backdrop-filter: blur(8px);
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(0.625rem) rotate(45deg);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-0.625rem) rotate(-45deg);
+  }
+
+  /* アニメーション */
+  .hamburger span {
+    transition: 0.3s;
+  }
 }
 
 /* works
@@ -164,6 +267,7 @@ h5 {
 .mockup_img {
   margin: 2rem auto;
 }
+
 h6 {
   font-size: 1.2rem;
   font-weight: 300;
@@ -177,6 +281,7 @@ h6 {
   margin-bottom: 3rem;
 }
 
+/* 制作概要 */
 .works_overview dl {
   display: grid;
   grid-template-columns: 10rem 1fr;
@@ -186,12 +291,14 @@ h6 {
   font-size: 1rem;
 }
 
+/* コンセプト */
 .works_concept p {
   flex: 7;
   margin-left: 2rem;
   font-size: 1rem;
 }
 
+/* デザインの工夫 */
 .works_design_style {
   flex: 7;
   margin-left: 2rem;
@@ -216,14 +323,18 @@ h6 {
   /* border-left: 1px solid var(--text); */
   padding-left: 1rem;
 }
+
 .works_design ul {
   margin-top: 1rem;
   margin-left: 1rem;
 }
+
 .works_design ul li {
   list-style-type: disc;
+  margin-bottom: 0.5rem;
 }
 
+/* 実装・技術的な工夫 */
 .works_development ul {
   flex: 7;
   font-size: 1rem;
@@ -242,12 +353,10 @@ h6 {
 
 .site_link {
   padding: 1rem 1.5rem;
-  /* border: 1px solid var(--accent); */
-  /* background-color: var(--accent); */
+  background-color: var(--accent);
   color: var(--text);
   text-decoration: none;
-  background-color: #ff6f3156;
-  border: 1px solid var(--accent);
+  transition: 0.5s;
 }
 
 .site_link span {
@@ -255,13 +364,74 @@ h6 {
 }
 
 .site_link:hover {
-  background-color: var(--accent);
-  transition: 0.5s;
+  background-color: #ff6f3156;
+  border: 1px solid var(--accent);
 }
 
 .site__link_box {
   text-align: center;
   margin: 5rem 0 15rem 0;
+}
+
+@media screen and (max-width: 768px) {
+  .works_text {
+    flex-direction: column;
+  }
+
+  .works_item {
+    flex-direction: column;
+  }
+
+  .mockup_img {
+    text-align: center;
+  }
+  h6 {
+    border-bottom: 1px solid var(--accent);
+    border-right: none;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    margin: 1.5rem 0 0.5rem 0;
+    font-weight: 400;
+  }
+
+  /* 制作概要 */
+  .works_overview dl {
+    grid-template-columns: 7rem 1fr;
+    gap: 0.5rem 1rem;
+    margin-left: 0;
+  }
+
+  /* コンセプト */
+  .works_concept p {
+    margin-left: 0;
+  }
+
+  /* デザインの工夫 */
+
+  .site_color {
+    text-align: center;
+  }
+  .works_design_style {
+    margin-left: 0;
+  }
+
+  .works_style {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .works_style p:nth-of-type(1) {
+    margin-top: 1rem;
+    font-weight: 400;
+  }
+  .works_font {
+    display: flex;
+    padding-left: 0;
+  }
+
+  /* 実装・技術的な工夫 */
+  .works_development ul {
+    margin-left: 1rem;
+  }
 }
 
 /* graphic */

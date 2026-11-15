@@ -115,7 +115,7 @@ header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 4rem;
+  height: 6rem;
 }
 
 header h1 {
@@ -125,6 +125,12 @@ header h1 {
 header ul {
   display: flex;
   gap: 2rem;
+}
+
+header h1 img {
+  width: 4rem;
+  height: auto;
+  display: block;
 }
 
 nav {
@@ -155,6 +161,10 @@ nav a:hover::after {
 }
 
 @media screen and (max-width: 768px) {
+  header .container {
+    height: 4rem;
+  }
+
   .hamburger {
     display: flex;
     flex-direction: column;
@@ -227,7 +237,7 @@ nav a:hover::after {
   min-height: 50vh;
   max-width: 85%;
   margin: 0 auto;
-  padding-bottom: 3rem;
+  padding-bottom: 2rem;
 }
 
 .fv_text {
