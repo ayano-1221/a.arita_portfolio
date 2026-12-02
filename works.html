@@ -1,411 +1,395 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    　
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>arita ayano Portfolio</title>
-    <meta name="description" content="arita ayano Portfolio" />
-    <link rel="stylesheet" href="css/ress.css" />
-    <link rel="stylesheet" href="css/works.css" />
 
-    <script type="module" src="./js/script.js"></script>
-    <!-- フォント -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Idiqlat:wght@200;300;400&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="UTF-8" />
+  　
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>arita ayano Portfolio</title>
+  <meta name="description" content="arita ayano Portfolio" />
+  <link rel="stylesheet" href="css/ress.css" />
+  <link rel="stylesheet" href="css/works.css" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Zen+Kurenaido&display=swap"
-      rel="stylesheet"
-    />
+  <script type="module" src="./js/script.js"></script>
+  <!-- フォント -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Idiqlat:wght@200;300;400&display=swap"
+    rel="stylesheet" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap"
-      rel="stylesheet"
-    />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zen+Kurenaido&display=swap"
+    rel="stylesheet" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap"
+    rel="stylesheet" />
 
-  <body id="top">
-    <header>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body id="top">
+  <header>
+    <div class="container">
+      <h1>
+        <a href="index.html"><img src="images/header_logo.svg" alt="" /></a>
+      </h1>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html#about">about</a></li>
+          <li><a href="index.html#skills">skills</a></li>
+          <li><a href="works.html">works</a></li>
+          <li><a href="index.html#contact">contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="works">
       <div class="container">
-        <h1>
-          <a href="index.html"><img src="images/header_logo.svg" alt="" /></a>
-        </h1>
+        <h3>works</h3>
+        <section class="website">
+          <h4>web site</h4>
 
-        <nav class="nav">
-          <ul>
-            <li><a href="index.html#about">about</a></li>
-            <li><a href="index.html#skills">skills</a></li>
-            <li><a href="works.html">works</a></li>
-            <li><a href="index.html#contact">contact</a></li>
-          </ul>
-        </nav>
+          <article class="works_card" id="tails-home_site">
+            <section class="works_text">
+              <p class="work_title"><span>01</span>tails-home site</p>
 
-        <button class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </header>
-
-    <main>
-      <section id="works">
-        <div class="container">
-          <h3>works</h3>
-          <section class="website">
-            <h4>web site</h4>
-
-            <article class="works_card" id="tails-home_site">
-              <section class="works_text">
-                <p class="work_title"><span>01</span>tails-home site</p>
-
-                <div class="work_camp_title">
-                  <h5>しっぽの家</h5>
-                  <p>架空の保護犬・保護猫サイト</p>
-                </div>
-              </section>
-
-              <div class="mockup_img">
-                <img src="images/tails-home_site_mocup.png" alt="" />
+              <div class="work_camp_title">
+                <h5>しっぽの家</h5>
+                <p>架空の保護犬・保護猫サイト</p>
               </div>
-              <section class="works_item works_overview">
-                <h6>制作概要</h6>
-                <dl>
-                  <dt>制作種別</dt>
-                  <dd>チーム制作（TOPページを担当）</dd>
-                  <dt>制作期間</dt>
-                  <dd>約1週間</dd>
-                  <dt>使用ツール</dt>
-                  <dd>html / css / JavaScript</dd>
-                </dl>
-              </section>
+            </section>
 
-              <section class="works_item works_concept">
-                <h6>制作コンセプト</h6>
-                <p>
-                  初めて保護犬・保護猫を迎える人でも、安心して譲渡会への参加を検討できるサイトを目指した。保護犬・保護猫に興味があっても、知識や経験がなく不安を感じている人に向けて、譲渡会の情報や参加方法、受け入れに関する情報を分かりやすく提供する。サイトを通じて不安を解消し、譲渡会に予約し参加してもらい、新しい家族との出会いにつなげることを目的としている。
-                </p>
-              </section>
-
-              <section class="works_item works_design">
-                <h6>デザインの工夫</h6>
-                <div class="works_design_style">
-                  <div class="works_style">
-                    <div class="works_color">
-                      <p>Color</p>
-                      <div class="site_color">
-                        <img src="images/tails-home_color.png" alt="" />
-                      </div>
-                    </div>
-                    <div class="works_font">
-                      <p>Font</p>
-                      <p>Rounded Mplus 1c</p>
-                    </div>
-                  </div>
-
-                  <ul>
-                    <li>
-                      ベージュやグリーンを基調に、温かみと安心感のある配色にした。
-                    </li>
-                    <li>
-                      保護犬・保護猫の写真を大きく使用し、動物たちの魅力や活動内容が直感的に伝わるようにした。
-                    </li>
-                    <li>
-                      情報をセクションごとに整理し、初めて訪れた人でも必要な情報を見つけやすい構成にした。
-                    </li>
-                    <li>
-                      譲渡会への参加ボタンを目立つ位置に配置し、予約フォームへスムーズに移動できるようにした。
-                    </li>
-                  </ul>
-                </div>
-              </section>
-
-              <section class="works_item works_development">
-                <h6>実装・技術的な工夫</h6>
-                <ul>
-                  <li>
-                    PC・スマートフォンそれぞれの画面幅に合わせてレイアウトを調整し、どの端末からでも閲覧しやすいようにした。
-                  </li>
-                  <li>
-                    JavaScriptを使用し、スマートフォンでメニューを開閉できるように実装した。
-                  </li>
-                  <li>
-                    画面サイズに応じて画像の表示範囲や配置を調整し、写真の魅力が伝わるようにした。
-                  </li>
-                </ul>
-              </section>
-
-              <div class="site__link_box">
-                <a
-                  href="https://ayano-1221.github.io/tails-home-me/"
-                  class="site_link"
-                  target="_blank"
-                  >View Website<span>→</span></a
-                >
-              </div>
-            </article>
-
-            <!-- <article class="works_card" id="camp_site">
-              <section class="works_text">
-                <p class="work_title"><span>02</span>Camp site</p>
-
-                <div class="work_camp_title">
-                  <h5>森ノ余白</h5>
-                  <p>架空のキャンプ場サイト</p>
-                </div>
-              </section>
-
-              <div class="mockup_img">
-                <img src="images/camp_site_mockup.png" alt="" />
-              </div>
-              <section class="works_item works_overview">
-                <h6>制作概要</h6>
-                <dl>
-                  <dt>制作種別</dt>
-                  <dd>個人制作</dd>
-                  <dt>制作期間</dt>
-                  <dd>約2週間</dd>
-                  <dt>使用ツール</dt>
-                  <dd>html / css / JavaScript</dd>
-                </dl>
-              </section>
-
-              <section class="works_item works_concept">
-                <h6>コンセプト</h6>
-                <p>
-                  仕事の疲れを癒やし、自然の中で静かにリフレッシュしたい35歳の男性をターゲットに、日常を離れてゆっくり過ごせるキャンプ場の魅力を伝えるサイトを制作した。
-                  自然豊かな環境や施設の特徴、宿泊プランなどの情報を分かりやすく紹介し、利用者が自分に合った過ごし方をイメージできる構成にした。サイトを通じてキャンプ場への興味を高め、宿泊予約につなげることを目的としている。
-                </p>
-              </section>
-
-              <section class="works_item works_design">
-                <h6>デザインの工夫</h6>
-                <div class="works_design_style">
-                  <div class="works_style">
-                    <div class="works_color">
-                      <p>Color</p>
-
-                      <div class="site_color">
-                        <img src="images/campsite_color.png" alt="" />
-                      </div>
-                    </div>
-                    <div class="works_font">
-                      <p>Font</p>
-                      <p>Zen Kaku Gothic New</p>
-                    </div>
-                  </div>
-
-                  <ul>
-                    <li>
-                      深いグリーンやベージュ、ブラウンを基調に、自然の温もりと落ち着きを感じられる配色にした。オレンジをアクセントに使用し、予約ボタンなどの視認性を高めた。
-                    </li>
-                    <li>
-                      森やキャンプ風景の写真を大きく使用し、自然の中で過ごす時間や施設の雰囲気が伝わるようにした。
-                    </li>
-                    <li>
-                      Zen Kaku Gothic
-                      Newを採用し、落ち着いた印象を保ちながら読みやすさにも配慮した。
-                    </li>
-                    <li>
-                      余白を広めに取り、情報を詰め込みすぎず、ゆったりとした時間の流れを感じられるデザインにした。
-                    </li>
-                  </ul>
-                </div>
-              </section>
-
-              <section class="works_item works_development">
-                <h6>実装・技術的な工夫</h6>
-                <ul>
-                  <li>
-                    JavaScriptを使用して画像を切り替え、キャンプ場の雰囲気や施設の魅力を複数の写真で伝えられるようにした。
-                  </li>
-                  <li>
-                    各コンテンツへスムーズに移動できるようにし、必要な情報を探しやすくした。
-                  </li>
-                  <li>
-                    宿泊予約ボタンを目立つ位置に配置し、宿泊プランの確認から予約へ進みやすい構成にした。
-                  </li>
-                </ul>
-              </section>
-
-              <div class="site__link_box">
-                <a
-                  href="https://ayano-1221.github.io/camp_site/"
-                  class="site_link"
-                  target="_blank"
-                  >View Website<span>→</span></a
-                >
-              </div>
-            </article> -->
-          </section>
-
-          <section class="graphic_design" id="graphic">
-            <h4>graphic design</h4>
-            <div class="graphic_list">
-              <img
-                src="images/onsen_hotel.webp"
-                alt=""
-                class="graphic_item"
-                data-title="温泉宿特集バナー(架空)"
-                data-purpose="温泉宿の魅力を発信し、宿泊への興味・関心を高める。"
-                data-target="旅行や温泉でリフレッシュしたい人。"
-                data-point="温泉や紅葉、宿の外観などの写真を組み合わせ、旅行の特別感や季節感を表現。中央に大きくタイトルを配置して視線を集め、宿泊料金と予約ボタンを目立たせることで予約につながる構成にした。"
-                data-tool="Illustrator"
-              />
-              <img
-                src="images/music_service.webp"
-                alt=""
-                class="graphic_item"
-                data-title="音楽配信サービスのバナー(架空)"
-                data-purpose="音楽配信サービスの認知拡大と利用促進につなげる"
-                data-target="10～40代男女"
-                data-point="星空を背景に使用し、懐かしい思い出や音楽の世界観を表現。人物写真を中央に配置して感情移入しやすくし、黄色のCTAボタンでサービスの利用を促すデザインにした"
-                data-tool="Illustrator"
-              />
-              <img
-                src="images/heir_salon.webp"
-                alt=""
-                class="graphic_item"
-                data-title="美容室のキャンペーンInstagram投稿(架空)"
-                data-purpose="梅雨前の縮毛矯正・髪質改善キャンペーンを告知し、新規顧客の集客につなげる"
-                data-target="20～30代女性(髪の広がりやうねりに悩む方)"
-                data-point="仕上がりの美しさが伝わる髪の写真を大きく使用。落ち着いたモノトーンの配色で上品さを演出し、施術内容やキャンペーン価格を目立つように配置した。"
-                data-tool="Illustrator"
-              />
-
-              <img
-                src="images/study_abroad.webp"
-                alt=""
-                class="graphic_item"
-                data-title="短期留学説明会チラシ(架空)"
-                data-purpose="短期留学説明会の参加者募集と認知拡大につなげる"
-                data-target="18～29歳(海外や留学に興味のある方)"
-                data-point="海外の風景写真を複数使用し、留学への期待感や楽しさを表現。青を基調とした配色で爽やかな印象に仕上げ、開催日時や場所、対象者などの情報を整理して見やすく配置した。"
-                data-tool="Canva"
-              />
-              <img
-                src="images/summer_festival.webp"
-                alt=""
-                class="graphic_item"
-                data-title="美容専門学校の夏フェスチラシ"
-                data-purpose="学校イベントの認知拡大と高校生の来場促進につなげる。"
-                data-target="美容分野に興味がある高校生や進学を検討している学生。"
-                data-point="イベントの楽しさが伝わるよう、写真やイラストを複数使用した賑やかなデザインにした。目を引く配色と大きなタイトルでイベント感を演出し、開催日時や内容、特典などの情報を整理して掲載した。"
-                data-tool="Canva"
-              />
-              <img
-                src="images/beach_yoga.webp"
-                alt=""
-                class="graphic_item"
-                data-title="ビーチヨガイベントのチラシ(架空)"
-                data-purpose="ビーチヨガイベントの認知拡大と参加者の募集につなげる。"
-                data-target="20～40代女性(健康・美容に関心のある方)"
-                data-point="夕暮れの海とヨガをする人物のシルエットを使用し、開放感とリラックスした雰囲気を表現。淡いブルーを基調に余白を活かし、イベント情報を見やすく整理した。"
-                data-tool="Canva"
-              />
-
-              <img
-                src="images/eyelash_serum.webp"
-                alt=""
-                class="graphic_item"
-                data-title="まつ毛美容液のInstagram投稿(架空)"
-                data-purpose="商品の特徴や魅力を伝え、認知拡大とプレゼント企画への参加を促す。"
-                data-target="20～40代女性"
-                data-point="目元のアップ写真をメインに使用し、商品の使用イメージを伝達。清潔感のある淡い色味と青の文字で爽やかさを演出し、商品の特徴やキャンペーン情報を整理して配置した。"
-                data-tool="Illustrator"
-              />
-              <img
-                src="images/strawberry_smoothie.webp"
-                alt=""
-                class="graphic_item"
-                data-title="いちごスムージーInstagram投稿(架空)"
-                data-purpose="季節限定商品の魅力を発信し、来店・購入につなげる。"
-                data-target="10～30代女性"
-                data-point="いちごの写真を大きく配置し、商品のフレッシュ感やおいしさを視覚的に表現。赤やピンクを基調に季節感を演出し、価格や商品名を分かりやすく掲載した。"
-                data-tool="Canva"
-              />
-              <img
-                src="images/office_staff.webp"
-                alt=""
-                class="graphic_item"
-                data-title="事務スタッフ求人のバナー(架空)"
-                data-purpose="求人情報をわかりやすく伝え、応募数増加につなげる"
-                data-target="20～40代女性"
-                data-point="青を基調とした配色で清潔感と信頼感を演出。人物写真を配置して親しみやすさを持たせ、勤務条件や待遇などの情報をチェック形式で整理した。応募ボタンも目立つ位置に配置した。"
-                data-tool="Illustrator"
-              />
-
-              <img
-                src="images/facial_slimming.webp"
-                alt=""
-                class="graphic_item"
-                data-title="小顔矯正バナー(架空)"
-                data-purpose="美容矯正の認知拡大と予約促進につなげる"
-                data-target="20～40代女性(フェイスライン・美容に関心のある方)"
-                data-point="柔らかい色味と施術イメージ写真を使用し、安心感と清潔感を表現。施術内容や価格を分かりやすく整理し、予約への導線を目立たせた。"
-                data-tool="Illustrator"
-              />
+            <div class="mockup_img">
+              <img src="images/tails-home_site_mocup.png" alt="" />
             </div>
-          </section>
+            <section class="works_item works_overview">
+              <h6>制作概要</h6>
+              <dl>
+                <dt>制作種別</dt>
+                <dd>チーム制作（TOPページを担当）</dd>
+                <dt>制作期間</dt>
+                <dd>約1週間</dd>
+                <dt>使用ツール</dt>
+                <dd>html / css / JavaScript</dd>
+              </dl>
+            </section>
 
-          <!-- モーダル -->
-          <div class="modal">
-            <div class="modal_content">
-              <button class="modal_close">×</button>
+            <section class="works_item works_concept">
+              <h6>制作コンセプト</h6>
+              <p>
+                初めて保護犬・保護猫を迎える人でも、安心して譲渡会への参加を検討できるサイトを目指した。保護犬・保護猫に興味があっても、知識や経験がなく不安を感じている人に向けて、譲渡会の情報や参加方法、受け入れに関する情報を分かりやすく提供する。サイトを通じて不安を解消し、譲渡会に予約し参加してもらい、新しい家族との出会いにつなげることを目的としている。
+              </p>
+            </section>
 
-              <img src="" alt="" class="modal_img" />
-              <div class="modal_text">
-                <dl class="modal_info">
-                  <div>
-                    <dt>制作物名</dt>
-                    <dd class="modal_title"></dd>
+            <section class="works_item works_design">
+              <h6>デザインの工夫</h6>
+              <div class="works_design_style">
+                <div class="works_style">
+                  <div class="works_color">
+                    <p>Color</p>
+                    <div class="site_color">
+                      <img src="images/tails-home_color.png" alt="" />
+                    </div>
                   </div>
-                  <div>
-                    <dt>目的</dt>
-                    <dd class="purpose"></dd>
+                  <div class="works_font">
+                    <p>Font</p>
+                    <p>Rounded Mplus 1c</p>
                   </div>
-                  <div>
-                    <dt>ターゲット</dt>
-                    <dd class="target"></dd>
-                  </div>
-                  <div>
-                    <dt>ポイント</dt>
-                    <dd class="point"></dd>
-                  </div>
-                  <div>
-                    <dt>使用ツール</dt>
-                    <dd class="tool"></dd>
-                  </div>
-                </dl>
+                </div>
+
+                <ul>
+                  <li>
+                    ベージュやグリーンを基調に、温かみと安心感のある配色にした。
+                  </li>
+                  <li>
+                    保護犬・保護猫の写真を大きく使用し、動物たちの魅力や活動内容が直感的に伝わるようにした。
+                  </li>
+                  <li>
+                    情報をセクションごとに整理し、初めて訪れた人でも必要な情報を見つけやすい構成にした。
+                  </li>
+                  <li>
+                    譲渡会への参加ボタンを目立つ位置に配置し、予約フォームへスムーズに移動できるようにした。
+                  </li>
+                </ul>
               </div>
+            </section>
+
+            <section class="works_item works_development">
+              <h6>実装・技術的な工夫</h6>
+              <ul>
+                <li>
+                  PC・スマートフォンそれぞれの画面幅に合わせてレイアウトを調整し、どの端末からでも閲覧しやすいようにした。
+                </li>
+                <li>
+                  JavaScriptを使用し、スマートフォンでメニューを開閉できるように実装した。
+                </li>
+                <li>
+                  画面サイズに応じて画像の表示範囲や配置を調整し、写真の魅力が伝わるようにした。
+                </li>
+              </ul>
+            </section>
+
+            <div class="site__link_box">
+              <a
+                href="https://ayano-1221.github.io/tails-home-me/"
+                class="site_link"
+                target="_blank">View Website<span>→</span></a>
+            </div>
+          </article>
+
+          <article class="works_card" id="camp_site">
+            <section class="works_text">
+              <p class="work_title"><span>02</span>Camp site</p>
+
+              <div class="work_camp_title">
+                <h5>森ノ余白</h5>
+                <p>架空のキャンプ場サイト</p>
+              </div>
+            </section>
+
+            <div class="mockup_img">
+              <img src="images/camp_site_mockup.png" alt="" />
+            </div>
+            <section class="works_item works_overview">
+              <h6>制作概要</h6>
+              <dl>
+                <dt>制作種別</dt>
+                <dd>個人制作</dd>
+                <dt>制作期間</dt>
+                <dd>約2週間</dd>
+                <dt>使用ツール</dt>
+                <dd>html / css / JavaScript</dd>
+              </dl>
+            </section>
+
+            <section class="works_item works_concept">
+              <h6>コンセプト</h6>
+              <p>
+                仕事の疲れを癒やし、自然の中で静かにリフレッシュしたい35歳の男性をターゲットに、日常を離れてゆっくり過ごせるキャンプ場の魅力を伝えるサイトを制作した。
+                自然豊かな環境や施設の特徴、宿泊プランなどの情報を分かりやすく紹介し、利用者が自分に合った過ごし方をイメージできる構成にした。サイトを通じてキャンプ場への興味を高め、宿泊予約につなげることを目的としている。
+              </p>
+            </section>
+
+            <section class="works_item works_design">
+              <h6>デザインの工夫</h6>
+              <div class="works_design_style">
+                <div class="works_style">
+                  <div class="works_color">
+                    <p>Color</p>
+
+                    <div class="site_color">
+                      <img src="images/campsite_color.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="works_font">
+                    <p>Font</p>
+                    <p>Zen Kaku Gothic New</p>
+                  </div>
+                </div>
+
+                <ul>
+                  <li>
+                    深いグリーンやベージュ、ブラウンを基調に、自然の温もりと落ち着きを感じられる配色にした。オレンジをアクセントに使用し、予約ボタンなどの視認性を高めた。
+                  </li>
+                  <li>
+                    森やキャンプ風景の写真を大きく使用し、自然の中で過ごす時間や施設の雰囲気が伝わるようにした。
+                  </li>
+                  <li>
+                    Zen Kaku Gothic
+                    Newを採用し、落ち着いた印象を保ちながら読みやすさにも配慮した。
+                  </li>
+                  <li>
+                    余白を広めに取り、情報を詰め込みすぎず、ゆったりとした時間の流れを感じられるデザインにした。
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="works_item works_development">
+              <h6>実装・技術的な工夫</h6>
+              <ul>
+                <li>
+                  JavaScriptを使用して画像を切り替え、キャンプ場の雰囲気や施設の魅力を複数の写真で伝えられるようにした。
+                </li>
+                <li>
+                  各コンテンツへスムーズに移動できるようにし、必要な情報を探しやすくした。
+                </li>
+                <li>
+                  宿泊予約ボタンを目立つ位置に配置し、宿泊プランの確認から予約へ進みやすい構成にした。
+                </li>
+              </ul>
+            </section>
+
+            <div class="site__link_box">
+              <a
+                href="https://ayano-1221.github.io/camp_site/"
+                class="site_link"
+                target="_blank">View Website<span>→</span></a>
+            </div>
+          </article>
+        </section>
+
+        <section class="graphic_design" id="graphic">
+          <h4>graphic design</h4>
+          <div class="graphic_list">
+            <img
+              src="images/onsen_hotel.webp"
+              alt=""
+              class="graphic_item"
+              data-title="温泉宿特集バナー(架空)"
+              data-purpose="温泉宿の魅力を発信し、宿泊への興味・関心を高める。"
+              data-target="旅行や温泉でリフレッシュしたい人。"
+              data-point="温泉や紅葉、宿の外観などの写真を組み合わせ、旅行の特別感や季節感を表現。中央に大きくタイトルを配置して視線を集め、宿泊料金と予約ボタンを目立たせることで予約につながる構成にした。"
+              data-tool="Illustrator" />
+            <img
+              src="images/music_service.webp"
+              alt=""
+              class="graphic_item"
+              data-title="音楽配信サービスのバナー(架空)"
+              data-purpose="音楽配信サービスの認知拡大と利用促進につなげる"
+              data-target="10～40代男女"
+              data-point="星空を背景に使用し、懐かしい思い出や音楽の世界観を表現。人物写真を中央に配置して感情移入しやすくし、黄色のCTAボタンでサービスの利用を促すデザインにした"
+              data-tool="Illustrator" />
+            <img
+              src="images/heir_salon.webp"
+              alt=""
+              class="graphic_item"
+              data-title="美容室のキャンペーンInstagram投稿(架空)"
+              data-purpose="梅雨前の縮毛矯正・髪質改善キャンペーンを告知し、新規顧客の集客につなげる"
+              data-target="20～30代女性(髪の広がりやうねりに悩む方)"
+              data-point="仕上がりの美しさが伝わる髪の写真を大きく使用。落ち着いたモノトーンの配色で上品さを演出し、施術内容やキャンペーン価格を目立つように配置した。"
+              data-tool="Illustrator" />
+
+            <img
+              src="images/study_abroad.webp"
+              alt=""
+              class="graphic_item"
+              data-title="短期留学説明会チラシ(架空)"
+              data-purpose="短期留学説明会の参加者募集と認知拡大につなげる"
+              data-target="18～29歳(海外や留学に興味のある方)"
+              data-point="海外の風景写真を複数使用し、留学への期待感や楽しさを表現。青を基調とした配色で爽やかな印象に仕上げ、開催日時や場所、対象者などの情報を整理して見やすく配置した。"
+              data-tool="Canva" />
+            <img
+              src="images/summer_festival.webp"
+              alt=""
+              class="graphic_item"
+              data-title="美容専門学校の夏フェスチラシ"
+              data-purpose="学校イベントの認知拡大と高校生の来場促進につなげる。"
+              data-target="美容分野に興味がある高校生や進学を検討している学生。"
+              data-point="イベントの楽しさが伝わるよう、写真やイラストを複数使用した賑やかなデザインにした。目を引く配色と大きなタイトルでイベント感を演出し、開催日時や内容、特典などの情報を整理して掲載した。"
+              data-tool="Canva" />
+            <img
+              src="images/beach_yoga.webp"
+              alt=""
+              class="graphic_item"
+              data-title="ビーチヨガイベントのチラシ(架空)"
+              data-purpose="ビーチヨガイベントの認知拡大と参加者の募集につなげる。"
+              data-target="20～40代女性(健康・美容に関心のある方)"
+              data-point="夕暮れの海とヨガをする人物のシルエットを使用し、開放感とリラックスした雰囲気を表現。淡いブルーを基調に余白を活かし、イベント情報を見やすく整理した。"
+              data-tool="Canva" />
+
+            <img
+              src="images/eyelash_serum.webp"
+              alt=""
+              class="graphic_item"
+              data-title="まつ毛美容液のInstagram投稿(架空)"
+              data-purpose="商品の特徴や魅力を伝え、認知拡大とプレゼント企画への参加を促す。"
+              data-target="20～40代女性"
+              data-point="目元のアップ写真をメインに使用し、商品の使用イメージを伝達。清潔感のある淡い色味と青の文字で爽やかさを演出し、商品の特徴やキャンペーン情報を整理して配置した。"
+              data-tool="Illustrator" />
+            <img
+              src="images/strawberry_smoothie.webp"
+              alt=""
+              class="graphic_item"
+              data-title="いちごスムージーInstagram投稿(架空)"
+              data-purpose="季節限定商品の魅力を発信し、来店・購入につなげる。"
+              data-target="10～30代女性"
+              data-point="いちごの写真を大きく配置し、商品のフレッシュ感やおいしさを視覚的に表現。赤やピンクを基調に季節感を演出し、価格や商品名を分かりやすく掲載した。"
+              data-tool="Canva" />
+            <img
+              src="images/office_staff.webp"
+              alt=""
+              class="graphic_item"
+              data-title="事務スタッフ求人のバナー(架空)"
+              data-purpose="求人情報をわかりやすく伝え、応募数増加につなげる"
+              data-target="20～40代女性"
+              data-point="青を基調とした配色で清潔感と信頼感を演出。人物写真を配置して親しみやすさを持たせ、勤務条件や待遇などの情報をチェック形式で整理した。応募ボタンも目立つ位置に配置した。"
+              data-tool="Illustrator" />
+
+            <img
+              src="images/facial_slimming.webp"
+              alt=""
+              class="graphic_item"
+              data-title="小顔矯正バナー(架空)"
+              data-purpose="美容矯正の認知拡大と予約促進につなげる"
+              data-target="20～40代女性(フェイスライン・美容に関心のある方)"
+              data-point="柔らかい色味と施術イメージ写真を使用し、安心感と清潔感を表現。施術内容や価格を分かりやすく整理し、予約への導線を目立たせた。"
+              data-tool="Illustrator" />
+          </div>
+        </section>
+
+        <!-- モーダル -->
+        <div class="modal">
+          <div class="modal_content">
+            <button class="modal_close">×</button>
+
+            <img src="" alt="" class="modal_img" />
+            <div class="modal_text">
+              <dl class="modal_info">
+                <div>
+                  <dt>制作物名</dt>
+                  <dd class="modal_title"></dd>
+                </div>
+                <div>
+                  <dt>目的</dt>
+                  <dd class="purpose"></dd>
+                </div>
+                <div>
+                  <dt>ターゲット</dt>
+                  <dd class="target"></dd>
+                </div>
+                <div>
+                  <dt>ポイント</dt>
+                  <dd class="point"></dd>
+                </div>
+                <div>
+                  <dt>使用ツール</dt>
+                  <dd class="tool"></dd>
+                </div>
+              </dl>
             </div>
           </div>
-          <!--  -->
         </div>
-      </section>
-
-      <a href="#top" class="page_top"></a>
-    </main>
-    <footer>
-      <div class="container">
-        <p><small>&copy;2026 ayano arita</small></p>
+        <!--  -->
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <a href="#top" class="page_top"></a>
+  </main>
+  <footer>
+    <div class="container">
+      <p><small>&copy;2026 ayano arita</small></p>
+    </div>
+  </footer>
+</body>
+
 </html>
