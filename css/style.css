@@ -18,6 +18,7 @@ body {
 
 html {
   scroll-padding-top: 7rem;
+  scroll-behavior: smooth;
 }
 
 img {
@@ -237,7 +238,7 @@ nav a:hover::after {
   min-height: 50vh;
   max-width: 85%;
   margin: 0 auto;
-  padding-bottom: 2rem;
+  padding: 3rem 0;
 }
 
 .fv_text {
@@ -284,6 +285,7 @@ nav a:hover::after {
     width: 100%;
     max-width: 100%;
     min-height: fit-content;
+    padding: 0;
   }
 
   .fv_text h2 {
@@ -347,7 +349,6 @@ nav a:hover::after {
 .skill_list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-
   gap: 2rem 2rem;
 }
 .skill_card img {
@@ -366,13 +367,14 @@ nav a:hover::after {
   font-size: 1rem;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 @media screen and (max-width: 768px) {
   .skill_list {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: 2.5rem 1rem;
+  }
+  .skill_card p {
+    font-size: 0.9rem;
   }
 }
 
@@ -570,19 +572,25 @@ html {
   transition: 0.5s;
 }
 
-/* ページトップボタン */
+@media screen and (max-width: 768px) {
+  .contact_mail {
+    flex-direction: column;
+    gap: 0.2rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* ページトップボタン
+==================================*/
 
 .page_top {
   width: 3.5rem;
   height: 3.5rem;
-
   border: 1px solid var(--accent);
   border-radius: 50%;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   transition: 0.3s;
   position: fixed;
   right: 3rem;
@@ -596,10 +604,8 @@ html {
   top: 43%;
   width: 1rem;
   height: 1rem;
-
   border-top: 1px solid var(--accent);
   border-right: 1px solid var(--accent);
-
   transform: rotate(-45deg);
 }
 
@@ -614,7 +620,7 @@ footer {
   justify-content: center;
   align-items: center;
   height: 4rem;
-  margin-top: 10rem;
+  margin-top: 5rem;
 }
 
 footer p {
@@ -625,6 +631,6 @@ footer p {
 @media screen and (max-width: 768px) {
   footer {
     height: 3rem;
-    margin-top: 5rem;
+    margin-top: 3rem;
   }
 }
